@@ -1,0 +1,8 @@
+node_modules/
+dist/
+reprokit-reports/
+.env
+.env.*
+*.log
+*.tsbuildinfo
+.DS_Store

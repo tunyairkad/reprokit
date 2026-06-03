@@ -1,0 +1,32 @@
+{
+  "name": "reprokit",
+  "version": "0.1.0",
+  "description": "Reproduce GitHub issues, PRs, and failing commands in Daytona sandboxes.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "reprokit": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "daytona",
+    "sandbox",
+    "repro",
+    "debugging",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@daytonaio/sdk": "^0.184.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
